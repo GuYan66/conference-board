@@ -1,5 +1,5 @@
 window.CONF_DATA = {
-  "generated_at": "2026-11-30T19:16:53.179876+00:00",
+  "generated_at": "2026-12-02T02:36:51.043077+00:00",
   "conferences": [
     {
       "id": "neurips26",
@@ -255,7 +255,7 @@ window.CONF_DATA = {
       "conference_end": "2027-05-28",
       "timezone": "AoE",
       "deadlines": {
-        "submission": "2026-11-27T23:59:59-12:00"
+        "submission": "2026-12-01T23:59:59-12:00"
       },
       "confidence": {
         "submission": "medium"
