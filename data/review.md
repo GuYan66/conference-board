@@ -1,4 +1,4 @@
-# 待人工校验 - 2026-12-02 02:36 生成
+# 待人工校验 - 2026-12-03 07:26 生成
 
 
 ## NeurIPS 2026
@@ -68,19 +68,22 @@
 - 待确认字段: place, abstract
 - 数据来源: https://eccv.ecva.net/Conferences/2026/Dates
 
-## WSDM 2027
+## WSDM 2025
 
 - WSDM 2026: 解析无结果 (https://wsdm-conference.org/2026/)
-- WSDM 2027: 投稿已截止 (2026-11-30)
+- WSDM 2027: 解析无结果 (https://wsdm-conference.org/2027/)
 - WSDM 2025: 投稿已截止 (2024-08-14)
-- WSDM: 所有候选投稿已截止，采用最近一届 2027
+- WSDM: 所有候选投稿已截止，采用最近一届 2025
 - 缺失字段: notification
-- 待确认字段: submission, place, abstract
-- 数据来源: https://wsdm-conference.org/2027/
+- 待确认字段: abstract, submission, camera_ready, place
+- 数据来源: https://wsdm-conference.org/2025/
 
 ## ICRA 2027
 
 - ICRA 2026: 解析无结果 (https://2026.ieee-icra.org/)
+- ICRA 2027: 投稿已截止 (2026-12-01)
+- ICRA 2025: 解析无结果 (https://2025.ieee-icra.org/)
+- ICRA: 所有候选投稿已截止，采用最近一届 2027
 - 缺失字段: notification
 - 待确认字段: submission
 - 数据来源: https://2027.ieee-icra.org/
