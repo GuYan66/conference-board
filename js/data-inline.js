@@ -1,5 +1,5 @@
 window.CONF_DATA = {
-  "generated_at": "2026-12-18T12:49:43.393209+00:00",
+  "generated_at": "2026-12-19T12:13:27.662034+00:00",
   "conferences": [
     {
       "id": "neurips26",
